@@ -21,3 +21,7 @@
 | Revel 0.12.0  | 2.781 || go1.6|
 | Swifton  | 4.380 || Swift 3.0-dev, --workers 2 |
 | Vapor  | 6.380 || Swift 3.0-dev, --workers 2 |
+| Kitura  | 6.380 || Swift 3.0-dev, --workers 2 |
+
+* All of the Server in swift are build with `--configuration=swift`
+
