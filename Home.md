@@ -11,5 +11,7 @@ Checkout the [slimane-example](https://github.com/noppoMan/slimane-example) to b
 2. `make`
 3. `.build/release/SlimaneExample`
 
+Here is [[benchmarking result ]]
+
 ## API Reference
 [Full Api Reference is here](http://rawgit.com/noppoMan/Slimane/develop/docs/api/index.html)
