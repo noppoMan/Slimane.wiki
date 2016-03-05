@@ -13,9 +13,9 @@
 ## Result
 
 * All of the Server in swift are build with `--configuration=swift` except for Kitura
-* Swift 3.0-dev
-* Node.js 5.5.7
-* go1.6
+* Swift version 3.0-dev (LLVM b361b0fc05, Clang 11493b0f62, Swift 24a0c3de75)
+* Node.js version 5.5.7
+* go version 1.6
 
 | Server       | Time (sec)| Time with Keep Alive (sec)| remarks |
 | --------------- |:---------------:| ---------------:|---------------:|
@@ -27,4 +27,3 @@
 | Swifton  | 4.380 || --workers 2 |
 | Vapor  | 6.380 || |
 | Kitura  | 5.211 || debug build. must be more over 2 times faster |
-
