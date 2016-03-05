@@ -20,3 +20,4 @@
 | Express 4.13.1  | 5.955 || Node.js 5.5.7, pm2 cluster -i max|
 | Revel 0.12.0  | 2.781 || go1.6|
 | Swifton  | 4.380 || Swift 3.0-dev, --workers 2 |
+| Vapor  | 6.380 || Swift 3.0-dev, --workers 2 |
