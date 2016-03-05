@@ -12,6 +12,8 @@
 
 ## Result
 
+* All of the Server in swift are build with `--configuration=swift`
+
 | Server       | Time (sec)| Time with Keep Alive (sec)| remarks |
 | --------------- |:---------------:| ---------------:|---------------:|
 | Slimane 0.1.0 | 1.387 ||Swift 3.0-dev, Cluster Mode|
@@ -22,6 +24,4 @@
 | Swifton  | 4.380 || Swift 3.0-dev, --workers 2 |
 | Vapor  | 6.380 || Swift 3.0-dev, --workers 2 |
 | Kitura  | 6.380 || Swift 3.0-dev, --workers 2 |
-
-* All of the Server in swift are build with `--configuration=swift`
 
