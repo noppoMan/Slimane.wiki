@@ -4,8 +4,11 @@
 * Instance: Amazon EC2 t2.medium(vCPU: 2, CPU Credits / hour: 24, MEM: 4)
 * OS: Ubuntu 14.04 LTS
 * Test Tool: Apache Bench
+
+## Conditions
 * requests: 10000
 * concurrency: 100
+* Respond own index HTML
 
 ## Result
 
