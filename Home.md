@@ -1,6 +1,3 @@
-Home
-
-
 ## Getting Started
 
 ### Install guide
