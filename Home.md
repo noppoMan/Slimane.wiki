@@ -10,3 +10,6 @@ Checkout the [slimane-example](https://github.com/noppoMan/slimane-example) to b
 1. `git clone https://github.com/noppoMan/slimane-example.git`
 2. `make`
 3. `.build/release/SlimaneExample`
+
+## API Reference
+[Full Api Reference is here](http://rawgit.com/noppoMan/Slimane/develop/docs/api/index.html)
