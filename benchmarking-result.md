@@ -19,7 +19,7 @@
 
 | Server       | Time (sec)| Time with Keep Alive (sec)| remarks |
 | --------------- |:---------------:| ---------------:|---------------:|
-| Slimane 0.1.0 | 1.387 || Cluster Mode|
+| Slimane 0.1.0 | 1.387 || Cluster Mode (2 core used)|
 | SlimaneHTTP 0.1.0 | 0.892  || Single thread|
 | Nginx 1.4.6 | 0.396 || worker connection 2|
 | Express 4.13.1  | 5.955 || pm2 cluster -i max|
