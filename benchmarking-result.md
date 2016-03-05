@@ -23,7 +23,7 @@
 | SlimaneHTTP 0.1.0 | 0.892  || Single thread|
 | Nginx 1.4.6 | 0.396 || worker connection 2|
 | Express 4.13.1  | 5.955 || pm2 cluster -i max|
-| Revel 0.12.0  | 2.781 || |
+| Revel 0.12.0  | 2.781 || concurrent wth goroutine |
 | Swifton  | 4.380 || --workers 2 |
 | Vapor  | 6.380 || --workers 2 |
 | Kitura  | 5.211 || debug build. must be more over 2 times faster |
