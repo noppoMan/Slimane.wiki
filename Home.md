@@ -14,4 +14,4 @@ Checkout the [slimane-example](https://github.com/noppoMan/slimane-example) to b
 Here is [[benchmarking result ]]
 
 ## API Reference
-[Full Api Reference is here](http://rawgit.com/noppoMan/Slimane/develop/docs/api/index.html)
+[Full Api Reference is here](http://rawgit.com/noppoMan/Slimane/master/docs/api/index.html)
