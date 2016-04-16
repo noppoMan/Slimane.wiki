@@ -1,18 +1,6 @@
 # Slimane Install Guide
 
-## Dependent Libraries
-* noppoMan/Suv
-* noppoMan/CLibUV
-* noppoMan/COpenSSL
-* noppoMan/SlimaneHTTP
-* noppoMan/HTTPParser
-* Zewo/CURIParser
-* Zewo/CHTTPParser
-* Zewo/Core
-
 ## Package.swift
-
-Here is Package.swift of minimum requirements
 
 ```swift
 import PackageDescription
@@ -20,15 +8,14 @@ import PackageDescription
 let package = Package(
     name: "SlimaneApp",
     dependencies: [
-        .Package(url: "https://github.com/noppoMan/Slimane.git", majorVersion: 0, minor: 1)
+        .Package(url: "https://github.com/noppoMan/Slimane.git", majorVersion: 0, minor: 2)
     ]
 )
 ```
 
-
 ## Install Guide
 
-### Linux
+### Ubuntu
 
 #### Install build tools for native libraries
 
@@ -36,12 +23,6 @@ let package = Package(
 ```sh
 # Install build tools and libssl-dev
 apt-get install build-essential libtool libssl-dev
-```
-
-#### yum
-```sh
-yum groupinstall "Development Tools"
-yum install kernel-devel kernel-headers libtool-ltdl* openssl-devel
 ```
 
 #### Build and Install native libraries
@@ -53,26 +34,13 @@ sh autogen.sh
 ./configure
 make
 make install
-
-# Install uri-parser
-git clone https://github.com/Zewo/uri_parser.git && cd uri_parser
-make
-make install
-
-# Install http-parser
-git clone https://github.com/Zewo/http_parser.git && cd http_parser
-make
-make install
 ```
-
 
 ### Mac OS X
 
 #### brew
 
 ```sh
-brew tap zewo/tap
-brew install http_parser uri_parser
 brew install libuv openssl
 brew link libuv --force
 brew link openssl --force
