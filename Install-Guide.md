@@ -22,9 +22,9 @@ let package = Package(
 #### apt-get
 ```sh
 # Install build tools and libssl-dev
-apt-get upgrade
-apt-get install build-essential libtool libssl-dev
-apt-get install automake
+sudo apt-get upgrade
+sudo apt-get install build-essential libtool libssl-dev
+sudo apt-get install automake clang
 ```
 
 #### Build and Install native libraries
