@@ -1,5 +1,25 @@
 # Slimane Install Guide
 
+## First Download/Install Swift
+### Ubuntu
+```sh
+wget https://swift.org/builds/development/ubuntu1404/swift-DEVELOPMENT-SNAPSHOT-2016-03-24-a/swift-DEVELOPMENT-SNAPSHOT-2016-03-24-a-ubuntu14.04.tar.gz
+tar xzvf swift-DEVELOPMENT-SNAPSHOT-2016-03-24-a-ubuntu14.04.tar.gz
+echo "PATH=swift-DEVELOPMENT-SNAPSHOT-2016-03-24-a-ubuntu14.04/usr/bin:$PATH" >> ~/.bashrc
+
+~/.bashrc
+swift -v
+```
+
+### Mac OSX
+
+Download swift-DEVELOPMENT-SNAPSHOT-2016-03-24-a from 
+https://swift.org/builds/development/xcode/swift-DEVELOPMENT-SNAPSHOT-2016-03-24-a/swift-DEVELOPMENT-SNAPSHOT-2016-03-24-a-osx.pkg
+
+```sh
+swift -v
+```
+
 ## Package.swift
 
 ```swift
