@@ -52,6 +52,8 @@ sudo apt-get install automake clang
 
 #### Build and Install native libraries
 
+**hiredis is not required for Slimane. If you wanna build slimane-example then need to install**
+
 ```sh
 # build and install libuv
 git clone https://github.com/libuv/libuv.git && cd libuv
