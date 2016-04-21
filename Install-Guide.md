@@ -59,6 +59,11 @@ sh autogen.sh
 ./configure
 make
 make install
+
+# build and install hiredis
+git clone https://github.com/redis/hiredis && cd hiredis
+make
+make install
 ```
 
 ### Mac OS X
@@ -66,9 +71,10 @@ make install
 #### brew
 
 ```sh
-brew install libuv openssl
+brew install libuv openssl hiredis
 brew link libuv --force
 brew link openssl --force
+brew link -f hiredis
 ```
 
 ## Build
