@@ -1,6 +1,9 @@
 # Slimane Install Guide
 
 ## First Download/Install Swift
+
+Recently Slimane works with swift-DEVELOPMENT-SNAPSHOT-2016-03-24-a-ubuntu14.04
+
 ### Ubuntu
 ```sh
 wget https://swift.org/builds/development/ubuntu1404/swift-DEVELOPMENT-SNAPSHOT-2016-03-24-a/swift-DEVELOPMENT-SNAPSHOT-2016-03-24-a-ubuntu14.04.tar.gz
