@@ -84,9 +84,12 @@ brew link -f hiredis
 make
 ```
 
-## Testing
+## Debug build
 ```sh
 make debug
+```
+## Testing
+```sh
 make test
 ```
 
