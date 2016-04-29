@@ -10,7 +10,7 @@
 * concurrency: 100
 * Respond own index HTML
 
-## Result
+## Results
 
 * All of the Server in swift are build with `--configuration=swift` except for Kitura
 * Swift version 3.0-dev (LLVM b361b0fc05, Clang 11493b0f62, Swift 24a0c3de75)
