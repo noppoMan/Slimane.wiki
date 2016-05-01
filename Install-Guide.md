@@ -92,6 +92,28 @@ make debug
 make test
 ```
 
+## Try First Slimane Project
+
+You can easy to start first Slimane app with [slimane-example](https://github.com/slimane-swift/slimane-example)
+
+### Getting Started
+```
+git clone https://github.com/slimane-swift/slimane-example.git
+cd slimane-example
+make
+```
+
+### Launch app
+```
+// Launch Single Thread app
+./build/release/SlimaneExample
+
+// Launch Cluster app
+./build/release/SlimaneExample --cluster
+```
+
+## Trouble Shooting
+
 ### LD_LIBRARY_PATH
 If You got `error while loading shared libraries: libuv.so.1: cannot open shared object file: No such file or directory`,
 Add /usr/local/lib into LD_LIBRARY_PATH
