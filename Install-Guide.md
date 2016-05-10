@@ -2,13 +2,13 @@
 
 ## First Download/Install Swift
 
-Recently Slimane works with swift-DEVELOPMENT-SNAPSHOT-2016-04-25-a
+Recently Slimane works with swift-DEVELOPMENT-SNAPSHOT-2016-05-09-a
 
 ### Ubuntu
 ```sh
-wget https://swift.org/builds/development/ubuntu1404/swift-DEVELOPMENT-SNAPSHOT-2016-04-25-a/swift-DEVELOPMENT-SNAPSHOT-2016-04-25-a-ubuntu14.04.tar.gz
-tar xzvf swift-DEVELOPMENT-SNAPSHOT-2016-04-25-a-ubuntu14.04.tar.gz
-echo "PATH=/your/path/to/swift-DEVELOPMENT-SNAPSHOT-2016-04-25-a-ubuntu14.04/usr/bin:$PATH" >> ~/.bashrc
+wget https://swift.org/builds/development/ubuntu1404/swift-DEVELOPMENT-SNAPSHOT-2016-05-09-a/swift-DEVELOPMENT-SNAPSHOT-2016-05-09-a-ubuntu14.04.tar.gz
+tar xzvf swift-DEVELOPMENT-SNAPSHOT-2016-05-09-a-ubuntu14.04.tar.gz
+echo "PATH=/your/path/to/swift-DEVELOPMENT-SNAPSHOT-2016-05-09-a-ubuntu14.04/usr/bin:$PATH" >> ~/.bashrc
 
 ~/.bashrc
 swift -v
@@ -16,7 +16,7 @@ swift -v
 
 ### Mac OSX
 
-* Download https://swift.org/builds/development/xcode/swift-DEVELOPMENT-SNAPSHOT-2016-04-25-a/swift-DEVELOPMENT-SNAPSHOT-2016-04-25-a-osx.pkg
+* Download https://swift.org/builds/development/xcode/swift-DEVELOPMENT-SNAPSHOT-2016-05-09-a/swift-DEVELOPMENT-SNAPSHOT-2016-05-09-a-osx.pkg
 * Double Click and install
 ```sh
 swift -v
