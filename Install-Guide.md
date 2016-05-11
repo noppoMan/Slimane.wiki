@@ -80,6 +80,9 @@ brew link -f hiredis
 
 ## Build
 ```sh
+# If you have the old build, need to run
+# make clean
+
 make
 ```
 
