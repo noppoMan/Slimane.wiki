@@ -30,7 +30,7 @@ import PackageDescription
 let package = Package(
     name: "SlimaneApp",
     dependencies: [
-        .Package(url: "https://github.com/noppoMan/Slimane.git", majorVersion: 0, minor: 3)
+        .Package(url: "https://github.com/noppoMan/Slimane.git", majorVersion: 0, minor: 4)
     ]
 )
 ```
