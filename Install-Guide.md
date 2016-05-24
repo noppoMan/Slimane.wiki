@@ -108,10 +108,10 @@ make debug
 
 ### Launch app
 ```
-// Launch Single Thread app
+# Launch Single Thread app
 .build/debug/SlimaneExample
 
-// Launch Cluster app
+# Launch Cluster app
 .build/debug/SlimaneExample --cluster
 ```
 
