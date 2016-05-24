@@ -100,14 +100,14 @@ make test
 You can easy to start first Slimane app with [slimane-example](https://github.com/slimane-swift/slimane-example)
 
 ### Getting Started
-```
+```sh
 git clone https://github.com/slimane-swift/slimane-example.git
 cd slimane-example
 make debug
 ```
 
 ### Launch app
-```
+```sh
 # Launch Single Thread app
 .build/debug/SlimaneExample
 
