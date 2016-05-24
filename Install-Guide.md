@@ -83,12 +83,12 @@ brew link -f hiredis
 # If you have the old build, need to run
 # make clean
 
-make
+make debug
 ```
 
-## Debug build
+## Release build
 ```sh
-make debug
+make
 ```
 ## Testing
 ```sh
@@ -103,7 +103,7 @@ You can easy to start first Slimane app with [slimane-example](https://github.co
 ```
 git clone https://github.com/slimane-swift/slimane-example.git
 cd slimane-example
-make
+make debug
 ```
 
 ### Launch app
