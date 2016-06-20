@@ -97,22 +97,22 @@ make test
 
 ## Try First Slimane Project
 
-You can easy to start first Slimane app with [slimane-example](https://github.com/slimane-swift/slimane-example)
+You can easy to start first Slimane app with [Slimane-Fullstack](https://github.com/noppoMan/Slimane-Fullstack)
 
 ### Getting Started
 ```sh
-git clone https://github.com/slimane-swift/slimane-example.git
-cd slimane-example
+git clone https://github.com/noppoMan/Slimane-Fullstack
+cd Slimane-Fullstack
 make debug
 ```
 
 ### Launch app
 ```sh
 # Launch Single Thread app
-.build/debug/SlimaneExample
+.build/debug/Example
 
 # Launch Cluster app
-.build/debug/SlimaneExample --cluster
+.build/debug/Example --cluster
 ```
 
 ## Trouble Shooting
