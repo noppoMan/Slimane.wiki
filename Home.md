@@ -10,9 +10,6 @@ Checkout the [[ Install Guide ]] to setup Slimane.
 
 Here is [[benchmarking result ]]
 
-## API Reference
-[Full Api Reference is here](http://rawgit.com/noppoMan/Slimane/master/docs/api/index.html)
-
 ## Working with the CPU Heavy tasks
 Checkout [[ guide of working with the cpu heavy tasks ]]
 
