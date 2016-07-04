@@ -63,6 +63,9 @@ app.use(router)
 ### Official Site
  - Should be included the documentations
 
+### Logger
+- Log4j like style is preferred
+
 ### Documentation
  - Suv
  - Skelton
