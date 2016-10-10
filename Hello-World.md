@@ -80,3 +80,7 @@ make debug
 ## 7. Let's check it out in Browser
 
 ![](https://raw.githubusercontent.com/wiki/noppoMan/Slimane/images/hello-world/browser.png)
+
+--
+
+**[=> Development with Xcode](https://github.com/noppoMan/Slimane/wiki/Xcode)**
