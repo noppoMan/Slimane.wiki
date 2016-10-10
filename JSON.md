@@ -2,7 +2,7 @@
 
 Register `BodyParser.JSON` into the middleware chains.
 
-Can get parsed json data throgh the `req.json` when content-type is `application/json`.  
+Can get parsed requested json body throgh the `req.json` when content-type is `application/json`.  
 `req.json` returns `SwiftyJSON.JSON?`
 
 ```swift
