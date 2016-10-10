@@ -21,5 +21,6 @@
  * Extras
     - [[Views]]
     - [[WebSocket]]
+    - [[HTTP Client]]
     - [[Promise]]
     - [[Working with third parties's modules]]
