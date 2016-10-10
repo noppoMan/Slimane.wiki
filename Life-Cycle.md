@@ -1,4 +1,4 @@
-# LifeCycles
+# Life Cycle
 
 ## Error Handling
 
