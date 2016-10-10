@@ -18,7 +18,7 @@ let package = Package(
 )
 ```
 
-### 3. Add First Code snippet to `Sources/main.swift`
+## 3. Add First Code snippet to `Sources/main.swift`
 
 ```swift
 import Slimane
@@ -59,24 +59,23 @@ try! app.listen()
 
 ```
 
-
-## 6. Build Slimane app
+## 4. Build Slimane app
 ```sh
 make debug
 ```
 
-### 7. Starting up Slimane MySlimaneApp
+## 5. Starting up Slimane MySlimaneApp
 ```
 .build/debug/MySlimaneApp
 ```
 
-### Let's check it out!
+## 6. Let's check it out!
 
-#### Curl
+### Curl
 
 ```sh
 curl http://localhost:3000
 ```
 
-#### Browser
+### Browser
 
