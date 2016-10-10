@@ -27,8 +27,8 @@
     - Others
 
  * [[Multicore]]
-    - Cluster Mode
-    - IPC
+    - [Cluster Mode](https://github.com/noppoMan/Slimane/wiki/Multicore#cluster-mode)
+    - [IPC](https://github.com/noppoMan/Slimane/wiki/Multicore#ipc)
 
  * DataBase
     - Redis
