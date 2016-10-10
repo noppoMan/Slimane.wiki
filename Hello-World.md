@@ -21,7 +21,7 @@ let package = Package(
 ## 3. Add Makefile into your project root
 
 ```sh
-wget https://raw.githubusercontent.com/noppoMan/Slimane/master/makefile ./Makefile
+wget https://raw.githubusercontent.com/noppoMan/Slimane/master/makefile
 ```
 
 ## 4. Add First Code snippet to `Sources/main.swift`
