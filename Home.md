@@ -6,7 +6,7 @@
 
 * Documentation
 
- * [[Basics]]
+ * Basics
     - Request
     - Response
     - Body
@@ -16,13 +16,13 @@
       - Error Handling
       - Finalization for the Request
 
- * [[Middlewares]]
+ * Middlewares
     - Sessions
     - JSON
     - Form Data
     - Static Assets Serving
 
- * [[Views]]
+ * Views
     - Mustache
     - Others
 
@@ -30,10 +30,10 @@
     - Cluster Mode
     - IPC
 
- * [[DataBase]]
+ * DataBase
     - Redis
 
- * [[Extras]]
+ * Extras
     - WebSocket
     - HTTP Client
     - Promise
