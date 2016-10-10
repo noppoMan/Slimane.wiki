@@ -12,7 +12,7 @@
     - Body
     - Routing
     - Middleware
-    - LifeCycles
+    - [[LifeCycles]]
       - Error Handling
       - Finalization for the Request
 
