@@ -23,3 +23,7 @@ sh autogen.sh
 make
 make install
 ```
+
+--
+
+### [=> Hello World](https://github.com/noppoMan/Slimane/wiki/Hello-World)
