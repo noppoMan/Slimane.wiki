@@ -7,8 +7,8 @@
 * Documentation
 
  * Basics
-    - Request
-    - Response
+    - [[Request]]
+    - [[Response]]
     - Body
     - [[Routing]]
     - [[Middleware]]
