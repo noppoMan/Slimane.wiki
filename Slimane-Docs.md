@@ -6,7 +6,7 @@
 
 * Documentation
 
- * Basic
+ * Basics
     - [[Request]]
     - [[Response]]
     - [[Body]]
