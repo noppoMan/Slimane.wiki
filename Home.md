@@ -12,9 +12,9 @@
     - Body
     - Routing
     - Middleware
-    - [[LifeCycles]]
-      - Error Handling
-      - Finalization for the Request
+    - [[Life Cycle]]
+      - [Error Handling](https://github.com/noppoMan/Slimane/wiki/Life-Cycle#error-handling)
+      - [Finalization for the Request](https://github.com/noppoMan/Slimane/wiki/Life-Cycle#finalization-for-the-request)
 
  * Middlewares
     - Sessions
