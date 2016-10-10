@@ -18,7 +18,13 @@ let package = Package(
 )
 ```
 
-## 3. Add First Code snippet to `Sources/main.swift`
+## 3. Add Makefile into your project root
+
+```sh
+wget https://raw.githubusercontent.com/noppoMan/Slimane/master/makefile ./Makefile
+```
+
+## 4. Add First Code snippet to `Sources/main.swift`
 
 ```swift
 import Slimane
@@ -59,23 +65,15 @@ try! app.listen()
 
 ```
 
-## 4. Build Slimane app
+## 5. Build Slimane app
 ```sh
 make debug
 ```
 
-## 5. Starting up Slimane MySlimaneApp
+## 6. Starting up Slimane MySlimaneApp
 ```
 .build/debug/MySlimaneApp
 ```
 
-## 6. Let's check it out!
-
-### Curl
-
-```sh
-curl http://localhost:3000
-```
-
-### Browser
+## 7. Let's check it out!
 
