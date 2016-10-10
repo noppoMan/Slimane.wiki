@@ -2,7 +2,7 @@
 
 ```sh
 mkdir MySlimaneApp && cd MySlimaneApp
-swift package init
+swift package init --type executable
 ```
 
 ## 2. Add Slimane to your Package.swift
