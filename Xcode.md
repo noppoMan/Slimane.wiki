@@ -15,6 +15,7 @@ To run the application select the command line application scheme MySlimaneApp o
 ![](https://raw.githubusercontent.com/wiki/noppoMan/Slimane/images/xcode/select-executable.png)
 
 **3. Run**
+
 Now click the run button ► or use the shortcut ⌘R. You should see the server running directly from your Xcode.
 
 ![](https://raw.githubusercontent.com/wiki/noppoMan/Slimane/images/xcode/run.png)
