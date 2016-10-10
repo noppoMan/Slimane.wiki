@@ -22,3 +22,7 @@ make
 make check
 make install
 ```
+
+--
+
+### [=> Go to Hello World](https://github.com/noppoMan/Slimane/wiki/Hello-World)
