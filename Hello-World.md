@@ -75,5 +75,8 @@ make debug
 .build/debug/MySlimaneApp
 ```
 
-## 7. Let's check it out!
+![](https://raw.githubusercontent.com/wiki/noppoMan/Slimane/images/hello-world/run.png)
 
+## 7. Let's check it out in Browser
+
+![](https://raw.githubusercontent.com/wiki/noppoMan/Slimane/images/hello-world/browser.png)
