@@ -26,4 +26,4 @@ make install
 
 --
 
-### [=> Hello World](https://github.com/noppoMan/Slimane/wiki/Hello-World)
+### [=> Go to Hello World](https://github.com/noppoMan/Slimane/wiki/Hello-World)
