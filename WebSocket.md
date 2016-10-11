@@ -1,4 +1,4 @@
-RFC-6455 WebSocket implementation for Swift.
+RFC-6455 WebSocket implementation for Slimane.
 
 * **Server**: https://github.com/slimane-swift/WebSocketServer
 * **Client**: https://github.com/slimane-swift/WebSocketClient
