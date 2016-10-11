@@ -4,7 +4,7 @@ A single instance of Slimane runs in a single thread. To take advantage of multi
 **A Master and Worker Pattern Example.**
 
 The request(handle) that came to master is send to worker via ipc.
-The worker is determined with simple round robin.
+The worker is determined with simple round robin algorithm.
 
 ```swift
 // For Cluster app
