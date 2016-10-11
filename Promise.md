@@ -1,8 +1,25 @@
-We have [Thrush](https://github.com/noppoMan/Thrush) to use Promise apis in the app to make beautiful asynchronous flow.
-Thrush has similar apis to the [ES promise](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Promise).
+The Promise object is used for asynchronous computations. A Promise represents a value which may be available now, or in the future, or never.
+
+In Slimane, There is no Promise library in codes. So need to install [Thrush](https://github.com/noppoMan/Thrush) which is a light weight Promise Implementation without threading.
+
+It also has similar apis to the [ES promise](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Promise).
 For more detail, visit https://github.com/noppoMan/Thrush
 
-Here is a replacement codes of the [Working with blocking functions](#working-with-blocking-functions) section with `Promise`
+## Package.swift
+```swift
+import PackageDescription
+
+let package = Package(
+    name: "MyApp",
+    dependencies: [
+        .Package(url: "https://github.com/noppoMan/Thrush.git", majorVersion: 0, minor: 2),
+    ]
+)
+```
+
+## Example
+
+Here is an asynchronously database manipulate example with Promise
 
 ```swift
 import Thrush
