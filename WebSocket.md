@@ -1,4 +1,4 @@
-Full-duplex communication channels over a single TCP connection.
+RFC-6455 WebSocket implementation for Swift.
 
 * **Server**: https://github.com/slimane-swift/WebSocketServer
 * **Client**: https://github.com/slimane-swift/WebSocketClient
