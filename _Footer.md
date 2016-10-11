@@ -1,1 +1,1 @@
-[Back to Home](https://github.com/noppoMan/Slimane/wiki)
+[Back to Documentation Home](https://github.com/noppoMan/Slimane/wiki)
