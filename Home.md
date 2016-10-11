@@ -23,8 +23,8 @@
     - [[Static Assets Serving]]
 
  * [[Views]]
-    - Stencil
-    - Others
+    - [Stencil](https://github.com/noppoMan/Slimane/wiki/Views#stencil)
+    - [Others](https://github.com/noppoMan/Slimane/wiki/Views#others)
 
  * [[Multicore]]
     - [Cluster Mode](https://github.com/noppoMan/Slimane/wiki/Multicore#cluster-mode)
