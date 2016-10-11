@@ -22,8 +22,8 @@
     - [[Form Data]]
     - [[Static Assets Serving]]
 
- * Views
-    - Mustache
+ * [[Views]]
+    - Stencil
     - Others
 
  * [[Multicore]]
