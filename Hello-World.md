@@ -1,4 +1,4 @@
-## 1. Create Your Application
+## 1. Initialize Your Application
 
 ```sh
 mkdir MySlimaneApp && cd MySlimaneApp
@@ -18,7 +18,7 @@ let package = Package(
 )
 ```
 
-## 3. Add Makefile into your project root
+## 3. Add the Makefile into your project root
 
 ```sh
 wget https://raw.githubusercontent.com/noppoMan/Slimane/0.9.x/makefile
