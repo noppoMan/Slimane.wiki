@@ -70,7 +70,7 @@ try! app.listen()
 make debug
 ```
 
-## 6. Starting up Slimane MySlimaneApp
+## 6. Starting up MySlimaneApp
 ```
 .build/debug/MySlimaneApp
 ```
